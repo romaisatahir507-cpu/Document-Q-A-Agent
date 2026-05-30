@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is a field of computer science that focuses on creating 
+systems capable of performing tasks that typically require human intelligence. These 
+tasks include learning, reasoning, problem-solving, perception, and language understanding.
+
+
+Machine Learning (ML) is a subset of AI that enables systems to learn from data without 
+being explicitly programmed. It uses algorithms to identify patterns and make decisions.
+
+Deep Learning is a specialized branch of machine learning that uses neural networks without
+multiple layers to analyze complex data such as images, audio, and text.
